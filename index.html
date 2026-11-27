@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Jafir Ashraf — Full-Stack AI Developer</title>
+  <meta name="description" content="Full-Stack AI Developer in Tamil Nadu, India. Production AI agents, RAG pipelines and Python backends. Team lead at CleverBrain.">
+  <meta name="author" content="Mohamed Jafir Ashraf">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#08090b" id="theme-color">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mohamed Jafir Ashraf — Full-Stack AI Developer">
+  <meta property="og:description" content="I build AI products that ship — agents, RAG pipelines and the backends behind them.">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mohamed Jafir Ashraf — Full-Stack AI Developer">
+  <meta name="twitter:description" content="I build AI products that ship — agents, RAG pipelines and the backends behind them.">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2308090b'/><text x='32' y='43' font-family='system-ui,sans-serif' font-size='26' font-weight='700' fill='%23d7ff5f' text-anchor='middle'>MJA</text></svg>">
+
+  <link rel="preload" href="assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (!dark) document.documentElement.dataset.theme = 'light';
+      } catch (error) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <noscript>
+    <style>
+      .reveal, .hero-eyebrow, .hero-lede, .hero-actions, .hero-meta { opacity: 1; transform: none; }
+      .hero-line > span { transform: none; }
+    </style>
+  </noscript>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Mohamed Jafir Ashraf",
+    "jobTitle": "Full-Stack AI Developer",
+    "email": "mdjafirashraf@gmail.com",
+    "address": { "@type": "PostalAddress", "addressRegion": "Tamil Nadu", "addressCountry": "IN" },
+    "worksFor": { "@type": "Organization", "name": "CleverBrain" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "University College of Engineering, Ramanathapuram" },
+    "knowsLanguage": ["English", "Tamil", "Arabic"],
+    "sameAs": [
+      "https://github.com/MdJafirAshraf",
+      "https://www.linkedin.com/in/mohamed-jafir-ashraf-bb3974192"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="MJA — Mohamed Jafir Ashraf, back to top">
+        <span class="brand-mark">MJA</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#work"><span>01</span>Work</a></li>
+          <li><a href="#about"><span>02</span>About</a></li>
+          <li><a href="#skills"><span>03</span>Skills</a></li>
+          <li><a href="#experience"><span>04</span>Experience</a></li>
+          <li><a href="#contact"><span>05</span>Contact</a></li>
+        </ul>
+        <div class="nav-foot">
+          <a class="nav-foot-mail" href="mailto:mdjafirashraf@gmail.com">mdjafirashraf@gmail.com</a>
+          <div class="nav-foot-links">
+            <a target="_blank" rel="noopener noreferrer" href="assets/mohamed_jafir_resume.pdf" download>Résumé <span aria-hidden="true">↓</span></a>
+            <a href="https://github.com/MdJafirAshraf" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/mohamed-jafir-ashraf-bb3974192" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="nav-foot-note"><span class="status-dot" aria-hidden="true"></span> Tamil Nadu, India · Open to remote</p>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme" aria-pressed="false" title="Switch colour theme">
+          <svg class="icon sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+          </svg>
+          <svg class="icon moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+          </svg>
+        </button>
+
+        <a class="btn btn-small" target="_blank" rel="noopener noreferrer" href="assets/mohamed_jafir_resume.pdf" download>
+          Résumé
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path>
+          </svg>
+        </a>
+
+        <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container">
+        <p class="eyebrow hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Available for AI engineering roles</span>
+        </p>
+
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-line"><span>Full-Stack</span></span>
+          <span class="hero-line"><span><span class="accent-text">AI</span> Developer</span></span>
+        </h1>
+
+        <div class="hero-intro">
+          <p class="hero-lede">
+            I design and build production AI systems — agent platforms, RAG pipelines,
+            and the backends that hold them together. Five years in, leading a team at CleverBrain.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">
+              Selected work
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"></path>
+              </svg>
+            </a>
+            <a class="btn btn-ghost" target="_blank" rel="noopener noreferrer" href="assets/mohamed_jafir_resume.pdf" download>
+              Download résumé
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12M7 10l5 5 5-5M5 21h14"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-meta">
+          <div class="metric">
+            <span class="metric-figure"><span class="metric-value" data-count="5">5</span><span class="metric-plus">+</span></span>
+            <span class="metric-label">Years building</span>
+          </div>
+          <div class="metric">
+            <span class="metric-figure"><span class="metric-value" data-count="10">10</span><span class="metric-plus">+</span></span>
+            <span class="metric-label">AI platforms shipped</span>
+          </div>
+          <div class="metric">
+            <span class="metric-figure"><span class="metric-value" data-count="7">7</span><span class="metric-plus">+</span></span>
+            <span class="metric-label">Trained individuals</span>
+          </div>
+          <div class="hero-links">
+            <a href="https://github.com/MdJafirAshraf" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/mohamed-jafir-ashraf-bb3974192" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            <a href="mailto:mdjafirashraf@gmail.com">Email <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#work">
+        <span>Scroll to explore</span>
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>LangGraph</span><i>✦</i><span>RAG</span><i>✦</i><span>MCP</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>React JS</span><i>✦</i><span>Docker</span><i>✦</i>
+        <span>Python</span><i>✦</i><span>FastAPI</span><i>✦</i><span>LangGraph</span><i>✦</i><span>RAG</span><i>✦</i><span>MCP</span><i>✦</i><span>PostgreSQL</span><i>✦</i><span>React JS</span><i>✦</i><span>Docker</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section section-work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">01</span>
+          <div class="section-heading">
+            <h2 id="work-title">Selected work</h2>
+            <p>Five key AI projects, from AI-powered engineering platforms to enterprise AI agents.</p>
+          </div>
+          <span class="section-aside">Open a project <span aria-hidden="true">↓</span></span>
+        </header>
+
+        <div class="work-list">
+          <details class="project reveal">
+            <summary class="project-summary">
+              <span class="project-index">01</span>
+              <span class="project-head">
+                <span class="project-title">PairFront.ai</span>
+                <span class="project-kind">AI forward-deployed engineer</span>
+              </span>
+              <span class="project-stack">Python · LangGraph · FastAPI</span>
+              <span class="project-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <p class="project-desc">An AI forward-deployed engineer platform that automates the software engineering workflow — from requirements through development, testing, validation and deployment.</p>
+              <div class="project-detail">
+                <div>
+                  <h3 class="detail-label">What it does</h3>
+                  <ul class="dash-list">
+                    <li>Turns business requirements into structured specifications</li>
+                    <li>Agents plan and run development tasks</li>
+                    <li>Generates code from the specification</li>
+                    <li>Automated testing and validation</li>
+                    <li>GitHub integration and Docker deployment</li>
+                    <li>Teams, Slack and email communication with configurable LLM providers</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="detail-label">My part</h3>
+                  <p class="detail-text">Specification generation, coding-agent workflows, ux-agent workflows, backend APIs, agent orchestration and integrations.</p>
+                  <h3 class="detail-label">Stack</h3>
+                  <p class="detail-mono">Python · FastAPI · React · LangChain · DeepAgents · PostgreSQL · pgvector · Docker · Azure OpenAI · Stitch MCP · Gemini</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="project reveal">
+            <summary class="project-summary">
+              <span class="project-index">02</span>
+              <span class="project-head">
+                <span class="project-title">Kaniverse</span>
+                <span class="project-kind">No-code AI application builder</span>
+              </span>
+              <span class="project-stack">Python · FastAPI · MySQL</span>
+              <span class="project-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <p class="project-desc">A no-code AI application builder where users assemble applications from configurable workflow nodes — custom code, API requests, website extraction and document processing — with simple and advanced RAG.</p>
+              <div class="project-detail">
+                <div>
+                  <h3 class="detail-label">What it does</h3>
+                  <ul class="dash-list">
+                    <li>Visual workflow node builder</li>
+                    <li>Custom code and API request nodes</li>
+                    <li>Website extraction and document processing</li>
+                    <li>Simple and advanced RAG pipelines</li>
+                    <li>Workflow execution and human-in-the-loop scheduling</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="detail-label">My part</h3>
+                  <p class="detail-text">Backend services, connector architecture, vector database integrations, RAG pipelines, workflow execution and human-in-the-loop scheduling.</p>
+                  <h3 class="detail-label">Stack</h3>
+                  <p class="detail-mono">Python · FastAPI · LangChain · RAG · MySQL · FAISS · Knowledge Retrieval</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          
+          <details class="project reveal">
+            <summary class="project-summary">
+              <span class="project-index">03</span>
+              <span class="project-head">
+                <span class="project-title">No-Code Chatbot Platform</span>
+                <span class="project-kind">WhatsApp & Website Automation</span>
+              </span>
+              <span class="project-stack">Python · Flask · JavaScript · Meta API</span>
+              <span class="project-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <p class="project-desc">A no-code platform that allows businesses to build and manage AI-powered chatbots for WhatsApp and websites without writing code.</p>
+              <div class="project-detail">
+                <div>
+                  <h3 class="detail-label">What it does</h3>
+                  <ul class="dash-list">
+                    <li>Builds chatbots using a visual drag-and-drop workflow</li>
+                    <li>Integrates chatbots with WhatsApp using Meta API</li>
+                    <li>Adds chatbots to business websites</li>
+                    <li>Automates customer conversations and responses</li>
+                    <li>Connects APIs and external services to chatbot workflows</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="detail-label">My part</h3>
+                  <p class="detail-text">Developed backend APIs, chatbot workflow logic, WhatsApp integrations and website chatbot functionality.</p>
+                  <h3 class="detail-label">Stack</h3>
+                  <p class="detail-mono">Python · Flask · JavaScript · JQuery · Bootstrap · Meta WhatsApp API · REST APIs</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="project reveal">
+            <summary class="project-summary">
+              <span class="project-index">04</span>
+              <span class="project-head">
+                <span class="project-title">AI-Assisted CRM</span>
+                <span class="project-kind">MCP server + natural-language operations</span>
+              </span>
+              <span class="project-stack">Python · FastAPI · MCP · Redis</span>
+              <span class="project-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <p class="project-desc">A full-stack CRM that AI agents can operate. An MCP server lets agents talk to backend services, and a built-in chatbot creates contacts, manages deals and updates leads from natural-language prompts.</p>
+              <div class="project-detail">
+                <div>
+                  <h3 class="detail-label">What it does</h3>
+                  <ul class="dash-list">
+                    <li>FastAPI endpoints exposed as both REST API and MCP tools</li>
+                    <li>Built-in chatbot for natural-language CRM operations</li>
+                    <li>JWT authentication on MCP access through request headers</li>
+                    <li>Role-based access control for REST API and MCP tools</li>
+                    <li>Redis cache memory to speed up agent-to-MCP communication</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="detail-label">My part</h3>
+                  <p class="detail-text">System architecture and layered structure, the MCP server on top of FastAPI endpoints, the LLM client and AI agent, Redis cache memory, JWT authentication and role-based access control.</p>
+                  <h3 class="detail-label">Stack</h3>
+                  <p class="detail-mono">Python · FastAPI · Langchain · MCP · Agent · Redis · JWT · LLMs</p>
+                </div>
+              </div>
+            </div>
+          </details>
+
+          <details class="project reveal">
+            <summary class="project-summary">
+              <span class="project-index">05</span>
+              <span class="project-head">
+                <span class="project-title">Knowledge Base RAG Chatbot</span>
+                <span class="project-kind">Retrieval-augmented generation</span>
+              </span>
+              <span class="project-stack">Python · FAISS · RAG</span>
+              <span class="project-toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project-body">
+              <p class="project-desc">A FastAPI application that provides a retrieval-augmented generation chatbot over a local FAISS vector store. Users upload documents through a web UI, which indexes them, then chat against those documents.</p>
+              <div class="project-detail">
+                <div>
+                  <h3 class="detail-label">What it does</h3>
+                  <ul class="dash-list">
+                    <li>Document upload and web UI</li>
+                    <li>FAISS vector store indexing</li>
+                    <li>Retrieval-augmented generation chatbot</li>
+                    <li>Chat against uploaded documents</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3 class="detail-label">My part</h3>
+                  <p class="detail-text">Full-stack implementation: FastAPI backend, FAISS vector store, RAG pipeline and web chat interface.</p>
+                  <h3 class="detail-label">Stack</h3>
+                  <p class="detail-mono">Python · FastAPI · FAISS · RAG · LLMs</p>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">02</span>
+          <div class="section-heading">
+            <h2 id="about-title">About</h2>
+            <p>The short version of how I work.</p>
+          </div>
+          <span class="section-aside">Tamil Nadu, India</span>
+        </header>
+
+        <div class="about-layout">
+          <div class="about-main reveal">
+            <p class="about-statement">I turn complex business requirements into <span class="accent-text">AI products</span> that hold up in production.</p>
+            <div class="about-copy">
+              <p>I'm a full-stack developer with over five years across backend engineering, API integrations and AI-powered products. These days my work sits at the intersection of LLM applications, RAG pipelines and multi-agent systems.</p>
+              <p>I lead a team at CleverBrain, where I shape architecture, build the backend, and stay close to deployment. I care about systems that are understandable six months later — clear boundaries, sensible data models, and AI that fails gracefully.</p>
+              <p>Right now I'm deepening my React and Next.js, system design and cloud skills, with the goal of building end-to-end AI products.</p>
+            </div>
+          </div>
+
+          <aside class="about-facts reveal" aria-label="Quick facts">
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>
+              </span>
+              <div><span class="fact-label">Location</span><span class="fact-value">Tamil Nadu, India</span></div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h7v14H4zM13 5h7v14h-7z"></path><path d="M6.5 9h2M15.5 9h2M6.5 12h2M15.5 12h2"></path></svg>
+              </span>
+              <div><span class="fact-label">Languages</span><span class="fact-value">English, Tamil</span></div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M8 4v3M16 4v3M3 9h18"></path></svg>
+              </span>
+              <div><span class="fact-label">Current role</span><span class="fact-value">Full-Stack Developer &amp; Team Lead, CleverBrain</span></div>
+            </div>
+            <div class="fact">
+              <span class="fact-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5-9-5z"></path><path d="M7 11v5c0 1.7 2.2 3 5 3s5-1.3 5-3v-5"></path></svg>
+              </span>
+              <div><span class="fact-label">Education</span><span class="fact-value">B.E. Computer Science, 2017–2021</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-skills" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">03</span>
+          <div class="section-heading">
+            <h2 id="skills-title">Skills &amp; tools</h2>
+            <p>Grouped by how I use them, not a wall of logos.</p>
+          </div>
+          <span class="section-aside">6 areas</span>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="7" rx="2"></rect><rect x="3" y="13" width="18" height="7" rx="2"></rect><path d="M7 7.5h.01M7 16.5h.01"></path></svg>
+            </span>
+            <h3>Backend</h3>
+            <p class="skill-note">APIs, services and data models.</p>
+            <ul class="skill-tags">
+              <li>Python</li><li>FastAPI</li><li>Flask</li><li>Django</li><li>REST APIs</li><li>PostgreSQL</li><li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"></path><path d="M19 15l.7 2.3L22 18l-2.3.7L19 21l-.7-2.3L16 18l2.3-.7L19 15z"></path></svg>
+            </span>
+            <h3>Generative AI</h3>
+            <p class="skill-note">Retrieval, prompting and evaluation.</p>
+            <ul class="skill-tags">
+              <li>LLMs</li><li>Prompt engineering</li><li>RAG</li><li>Embeddings</li><li>Pinecone</li><li>pgvector</li><li>FAISS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"></circle><circle cx="5" cy="19" r="2.5"></circle><circle cx="19" cy="19" r="2.5"></circle><path d="M12 7.5v3.5M12 11l-5.5 5.8M12 11l5.5 5.8"></path></svg>
+            </span>
+            <h3>AI agents</h3>
+            <p class="skill-note">Orchestration, tools and memory.</p>
+            <ul class="skill-tags">
+              <li>LangChain</li><li>LangGraph</li><li>DeepAgents</li><li>MCP</li><li>Multi-agent systems</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M9 21V9"></path></svg>
+            </span>
+            <h3>Frontend</h3>
+            <p class="skill-note">Interfaces for complex products.</p>
+            <ul class="skill-tags">
+              <li>React</li><li>JavaScript</li><li>JQuery</li><li>HTML</li><li>CSS</li><li>Bootstrap</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9L12 2z"></path><path d="M4 6.5l8 4.5 8-4.5M12 11v9"></path></svg>
+            </span>
+            <h3>Models</h3>
+            <p class="skill-note">Providers I build against.</p>
+            <ul class="skill-tags">
+              <li>Azure OpenAI</li><li>Anthropic</li><li>Gemini</li><li>Groq</li><li>Ollama</li><li>Hugging Face</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="skill-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M7 9l3 3-3 3M12.5 15H17"></path></svg>
+            </span>
+            <h3>Tooling</h3>
+            <p class="skill-note">Ship, secure and integrate.</p>
+            <ul class="skill-tags">
+              <li>Docker</li><li>Linux</li><li>Git</li><li>GitHub API</li><li>Jira API</li><li>Azure</li><li>AWS</li><li>Microsoft Teams</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-experience" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <span class="section-index">04</span>
+          <div class="section-heading">
+            <h2 id="experience-title">Experience</h2>
+            <p>Where I've worked and what I've owned.</p>
+          </div>
+          <span class="section-aside">5+ years</span>
+        </header>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-when">
+              <span class="timeline-period">2021 — Present</span>
+              <span class="timeline-length">Current role</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-top">
+                <h3>Software Engineer &amp; Team Lead</h3>
+                <span class="timeline-company">CleverBrain</span>
+              </div>
+              <p class="timeline-place">Ramanathapuram, Tamil Nadu</p>
+              <ul class="dash-list">
+                <li>Build backend applications and RESTful APIs in Python with Flask and FastAPI.</li>
+                <li>Design authentication and authorization systems and integrate third-party services.</li>
+                <li>Develop AI-powered applications with LLMs, RAG pipelines and agent workflows.</li>
+                <li>Build GitHub and Jira integrations, working with PostgreSQL and vector databases.</li>
+                <li>Shape product architecture, development and deployment, and guide junior engineers and frontend developers.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-when">
+              <span class="timeline-period">2017 — 2021</span>
+              <span class="timeline-length">Education</span>
+            </div>
+            <div class="timeline-body">
+              <div class="timeline-top">
+                <h3>B.E. Computer Science &amp; Engineering</h3>
+                <span class="timeline-company">University College of Engineering</span>
+              </div>
+              <p class="timeline-place">Ramanathapuram, Tamil Nadu</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-main reveal">
+            <span class="eyebrow">05 / Contact</span>
+            <h2 id="contact-title">Have an AI product that needs <span class="accent-text">shipping?</span></h2>
+            <p class="contact-lede">I'm open to full-stack AI, AI engineer and Python developer roles. Email is the quickest way to reach me.</p>
+          </div>
+
+          <div class="contact-panel reveal">
+            <a class="contact-row" href="mailto:mdjafirashraf@gmail.com">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">mdjafirashraf@gmail.com <span class="arrow" aria-hidden="true">↗</span></span>
+            </a>
+            <a class="contact-row" href="https://github.com/MdJafirAshraf" target="_blank" rel="noreferrer">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">MdJafirAshraf <span class="arrow" aria-hidden="true">↗</span></span>
+            </a>
+            <a class="contact-row" href="https://www.linkedin.com/in/mohamed-jafir-ashraf-bb3974192" target="_blank" rel="noreferrer">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">mohamed-jafir-ashraf <span class="arrow" aria-hidden="true">↗</span></span>
+            </a>
+            <a class="contact-row" target="_blank" rel="noopener noreferrer" href="assets/mohamed_jafir_resume.pdf" download>
+              <span class="contact-label">Résumé</span>
+              <span class="contact-value">Download PDF <span class="arrow" aria-hidden="true">↓</span></span>
+            </a>
+            <p class="contact-note"><span class="status-dot" aria-hidden="true"></span> Based in Tamil Nadu, India · Open to remote</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Mohamed Jafir Ashraf</p>
+      <p class="footer-mid">Full-Stack AI Developer</p>
+      <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
