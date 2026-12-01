@@ -244,6 +244,15 @@ svg {
   100% { transform: scaleX(0); transform-origin: right; }
 }
 
+@keyframes visualIn {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: var(--visual-opacity, 1); transform: none; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
 /* ---------- Header ---------- */
 
 .site-header {
@@ -474,6 +483,45 @@ svg {
 .hero .container {
   position: relative;
   z-index: 1;
+}
+
+/* ---------- Hero 3D object ---------- */
+
+.hero-visual {
+  --visual-opacity: 1;
+  position: absolute;
+  top: calc(var(--header-h) + clamp(6px, 1.4vw, 26px));
+  right: clamp(-70px, -3.2vw, -14px);
+  width: clamp(280px, 34vw, 460px);
+  aspect-ratio: 1 / 1;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0;
+  animation: visualIn 1400ms var(--ease) 520ms both;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, #000 62%, transparent 92%);
+  mask-image: radial-gradient(circle at 50% 50%, #000 62%, transparent 92%);
+}
+
+.hero-visual canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-visual.is-fallback::before,
+.hero-visual.is-fallback::after {
+  content: "";
+  position: absolute;
+  inset: 15%;
+  border: 1px solid var(--accent-line);
+  border-radius: 50%;
+}
+
+.hero-visual.is-fallback::after {
+  inset: 29%;
+  border-style: dashed;
+  opacity: 0.55;
+  animation: spin 44s linear infinite;
 }
 
 .eyebrow {
@@ -1352,6 +1400,15 @@ svg {
 
 /* ---------- Responsive ---------- */
 
+@media (max-width: 1200px) {
+  .hero-visual {
+    --visual-opacity: 0.55;
+    top: calc(var(--header-h) + 34px);
+    right: -7%;
+    width: clamp(240px, 30vw, 360px);
+  }
+}
+
 @media (max-width: 1000px) {
   .about-layout {
     grid-template-columns: 1fr;
@@ -1570,6 +1627,10 @@ svg {
   .hero {
     padding-top: calc(var(--header-h) + 58px);
   }
+
+  .hero-visual {
+    display: none;
+  }
 }
 
 @media (max-width: 720px) {
@@ -1755,6 +1816,12 @@ svg {
   .hero-actions,
   .hero-meta {
     opacity: 1;
+    transform: none;
+    animation: none !important;
+  }
+
+  .hero-visual {
+    opacity: var(--visual-opacity, 1);
     transform: none;
     animation: none !important;
   }

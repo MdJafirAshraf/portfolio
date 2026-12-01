@@ -7,6 +7,7 @@ A single-page, editorial portfolio for a full-stack AI developer. Static HTML, C
 - `index.html` — content and structure
 - `styles.css` — design tokens, layout, themes, motion
 - `script.js` — theme, mobile menu, scroll reveals, counters, project accordion
+- `scene.js` — the WebGL hero object (dependency-free)
 - `assets/fonts/` — self-hosted Space Grotesk, Inter and JetBrains Mono (latin subsets)
 - `resume.pdf` — add your résumé here (the download links point to it)
 - `README.md` — this file
@@ -19,6 +20,7 @@ A single-page, editorial portfolio for a full-stack AI developer. Static HTML, C
 - **Skills:** six icon-led categories instead of logo images.
 - **Work:** five expandable project rows — summary, description, features, my part and stack.
 - **Contact:** no form. Direct email, GitHub, LinkedIn and résumé links.
+- **3D:** a slowly turning wireframe icosahedron with an octahedron core sits at the top-right of the hero. It is drawn with hand-written WebGL in `scene.js`, so there is still no library, CDN or network request for it. It pauses off-screen, follows the light/dark accent colour and holds still for `prefers-reduced-motion`.
 - **Motion:** hero line reveal, pointer-reactive glow, marquee, scroll reveals, metric counters and hover states. All motion respects `prefers-reduced-motion`.
 
 ## Preview
@@ -35,6 +37,7 @@ Then visit http://127.0.0.1:4173/.
 
 - **Copy and links:** `index.html`. Each project is a `<details class="project">`; duplicate one to add another.
 - **Colours, type and spacing:** custom properties at the top of `styles.css`. Light-theme overrides live under `[data-theme="light"]`.
+- **3D hero object:** `scene.js`. The outer shape, core, spin speeds and alpha levels are set in the `meshes` array; it reads `--accent` so theme changes apply automatically.
 - **Résumé:** put `resume.pdf` next to `index.html`. Both the header and hero buttons use it.
 - **Fonts:** `@font-face` rules are at the top of `styles.css`; preloads are in the `<head>` of `index.html`.
 
